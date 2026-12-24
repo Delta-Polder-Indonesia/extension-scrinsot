@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Area Screenshot",
+  "description": "Ambil tangkapan layar hanya pada area kotak yang diblok oleh pengguna.",
+  "version": "1.0.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Ambil area screenshot (Alt+Shift+S)"
+  },
+  "commands": {
+    "capture-area": {
+      "suggested_key": {
+        "default": "Alt+Shift+S",
+        "mac": "Alt+Shift+S"
+      },
+      "description": "Mulai seleksi area tangkapan layar"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

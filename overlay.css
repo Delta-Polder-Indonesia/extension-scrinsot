@@ -1,0 +1,310 @@
+.area-ss-root {
+  all: initial;
+  box-sizing: border-box;
+  position: static;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.area-ss-root *,
+.area-ss-root *::before,
+.area-ss-root *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+}
+
+.area-ss-overlay {
+  all: initial;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2147483646;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-color: rgba(0, 0, 0, 0.35);
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.area-ss-selection-box {
+  all: initial;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  margin: 0;
+  padding: 0;
+  border: 1.5px solid #2563eb;
+  background-color: transparent;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0);
+  pointer-events: none;
+}
+
+.area-ss-selection-box--visible {
+  display: block;
+}
+
+.area-ss-dimension-label {
+  all: initial;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  margin: 0;
+  padding: 4px 8px;
+  border: 1px solid #2563eb;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.area-ss-dimension-label--visible {
+  display: block;
+}
+
+.area-ss-panel {
+  all: initial;
+  box-sizing: border-box;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 32px);
+  margin: 0;
+  padding: 12px;
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-align: left;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.area-ss-panel__header {
+  all: initial;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 20px;
+  margin: 0 0 8px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.area-ss-panel__title {
+  all: initial;
+  box-sizing: border-box;
+  display: inline-block;
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  color: #111827;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.area-ss-panel__status {
+  all: initial;
+  box-sizing: border-box;
+  display: inline-block;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 55%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  color: #6b7280;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.area-ss-panel__status--error {
+  color: #b91c1c;
+}
+
+.area-ss-panel__preview-wrap {
+  all: initial;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-height: 200px;
+  margin: 0;
+  padding: 8px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+  background-image:
+    linear-gradient(45deg, #e5e7eb 25%, transparent 25%),
+    linear-gradient(-45deg, #e5e7eb 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e5e7eb 75%),
+    linear-gradient(-45deg, transparent 75%, #e5e7eb 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.area-ss-panel__preview-img {
+  all: initial;
+  box-sizing: border-box;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 180px;
+  height: auto;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  object-fit: contain;
+}
+
+.area-ss-panel__footer {
+  all: initial;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.area-ss-btn {
+  all: initial;
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  height: 36px;
+  margin: 0;
+  padding: 0 10px;
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #111827;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.area-ss-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.area-ss-btn:active {
+  background-color: #e5e7eb;
+}
+
+.area-ss-btn:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+.area-ss-btn:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.area-ss-btn__icon {
+  all: initial;
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.area-ss-btn__icon svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+.area-ss-btn__text {
+  all: initial;
+  box-sizing: border-box;
+  display: inline-block;
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  color: inherit;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#area-ss-btn-close {
+  flex: 0 0 auto;
+  background-color: #f9fafb;
+}
